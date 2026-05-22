@@ -1,0 +1,14 @@
+/target/
+
+# For library crates, Cargo.lock is usually not committed.
+Cargo.lock
+
+# Editor and OS files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# tests
+tests/imu_ekf_api

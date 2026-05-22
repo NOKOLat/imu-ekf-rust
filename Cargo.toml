@@ -1,0 +1,11 @@
+[package]
+name = "imu_ekf"
+version = "0.1.0"
+edition = "2024"
+description = "An IMU extended Kalman filter for attitude estimation"
+readme = "readme.md"
+license = "CC0-1.0"
+keywords = ["imu", "ekf", "sensor-fusion", "attitude"]
+categories = ["algorithms", "embedded"]
+
+[dependencies]
